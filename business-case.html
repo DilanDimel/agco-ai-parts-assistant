@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business case · Table Two</title>
+<meta name="description" content="Pilot economics, costs and the 12-month roadmap.">
+<meta property="og:title" content="Business case · Table Two">
+<meta property="og:description" content="Pilot economics, costs and the 12-month roadmap.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Overview</a>
+<a href="research.html">Research</a>
+<a href="business-case.html" aria-current="page">Business case</a>
+<a href="privacy.html">Privacy &amp; security</a>
+<a href="tests.html">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<style>
+.sl { display:block; margin: 12px 0; font-size:.9rem; font-weight:600; }
+.sl span { display:flex; justify-content:space-between; gap:8px; }
+.sl output { font-family: var(--f-mono); color: var(--violet-ink); }
+.sl input { width:100%; accent-color: var(--violet); }
+.seg { display:inline-flex; border:1px solid var(--line-strong); border-radius:10px; overflow:hidden; }
+.seg button { border:0; background:#fff; padding:8px 16px; font:600 .9rem var(--f-body); cursor:pointer; }
+.seg button[aria-pressed="true"] { background: var(--violet); color:#fff; }
+.decision { font-family: var(--f-display); font-weight:800; font-size:1.2rem; }
+</style>
+<div class="page-head"><div class="wrap">
+  <span class="eyebrow">Business case</span>
+  <h1>What a 12-dealer pilot costs, measures and decides</h1>
+  <p class="lede">The pilot is bought for evidence, not payback. This page shows the reconciled costs, a pilot model built on eligible requests, incremental conversion, contribution margin and avoidable rework, and the 12-month roadmap to an executive decision.</p>
+  <nav class="toc" aria-label="On this page"><a href="#costs">Costs</a><a href="#model">Pilot model</a><a href="#scale">Expansion test</a><a href="#roadmap">Roadmap</a><a href="#gates">Gates and scorecard</a><a href="#change">Change management</a></nav>
+</div></div>
+
+<section id="costs"><div class="wrap">
+  <h2>Pilot-year cost: $1.7&ndash;3.2M <span class="badge est">TEAM ESTIMATE</span></h2>
+  <p class="muted">Our Sprint 10 draft listed these same lines but stated a total of $1.5&ndash;3.0M. The lines actually add to $1.7&ndash;3.2M, so that is the number we use everywhere now. The table below is computed from the line items, so it cannot drift.</p>
+  <div class="table-wrap mt2"><table id="cost-table"><thead><tr><th>Cost line</th><th>Type</th><th class="r">Low</th><th class="r">High</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+  <p class="small muted mt1">Estimates assume AGCO reuses FarmerCore, AGCO Connect, AGCONet and its ERP. AGCO finance would price these properly in months 1&ndash;3. Only the two annual lines continue after the pilot.</p>
+</div></section>
+
+<section id="model" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>Pilot model <span class="badge est">TEAM ASSUMPTIONS</span></h2>
+  <p class="muted">Move the sliders to test the assumptions. Eligible requests are app-photo or fault-code requests; volumes are set so they stay near one-third of a typical dealer's AGCO parts business (North America parts sales of $381.1M across 1,190 dealers is about $320K per dealer a year).<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup> <strong>Only incremental orders count as new revenue.</strong> Orders that simply moved from the phone to the app are not counted.</p>
+  <div class="grid g2 mt2" style="align-items:start">
+    <div class="card flat">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px"><strong>Scenario</strong><div class="seg" role="group" aria-label="Scenario"><button data-sc="low">Low</button><button data-sc="base" aria-pressed="true">Base</button><button data-sc="high">High</button></div></div>
+      <label class="sl"><span>Pilot dealers <output id="o-dealers"></output></span><input type="range" id="i-dealers" min="10" max="15" step="1" data-unit=""></label>
+      <label class="sl"><span>Eligible requests per dealer per month <output id="o-requestsPerDealerMonth"></output></span><input type="range" id="i-requestsPerDealerMonth" min="10" max="60" step="1" data-unit=""></label>
+      <label class="sl"><span>Incremental conversion vs control dealers (points) <output id="o-incrementalPoints"></output></span><input type="range" id="i-incrementalPoints" min="0" max="10" step="0.5" data-unit=" pts"></label>
+      <label class="sl"><span>Average parts order <output id="o-avgOrder"></output></span><input type="range" id="i-avgOrder" min="150" max="700" step="10" data-unit="$"></label>
+      <label class="sl"><span>Contribution margin on parts <output id="o-contributionMargin"></output></span><input type="range" id="i-contributionMargin" min="0.15" max="0.5" step="0.01" data-unit="%"></label>
+      <label class="sl"><span>Cut in wrong-part returns (baseline 6% of orders) <output id="o-wrongReduction"></output></span><input type="range" id="i-wrongReduction" min="0" max="0.5" step="0.05" data-unit="%"></label>
+      <label class="sl"><span>Dealer minutes saved per request <output id="o-minutesSaved"></output></span><input type="range" id="i-minutesSaved" min="0" max="15" step="1" data-unit=" min"></label>
+      <button class="btn ghost sm mt1" id="reset-model">Reset to base case</button>
+    </div>
+    <div>
+      <div class="table-wrap"><table id="model-table"><thead><tr><th>One pilot season (6 months)</th><th class="r">Value</th></tr></thead><tbody></tbody></table></div>
+      <div class="callout mt2" id="model-note"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="scale"><div class="wrap">
+  <h2>The expansion test at month 12</h2>
+  <div class="grid g2 mt2" style="align-items:start">
+    <div class="table-wrap"><table id="scale-table"><thead><tr><th>North America, full year (1,190 dealers)</th><th class="r">Value</th></tr></thead><tbody></tbody></table></div>
+    <div class="card accent">
+      <div class="label small muted">With these assumptions the pilot result says</div>
+      <div class="decision" id="decision">…</div>
+      <ul class="check mt1">
+        <li><strong>5+ points</strong> incremental conversion and no rise in wrong parts: recommend North America scale-up</li>
+        <li><strong>3&ndash;5 points:</strong> extend the pilot one more season</li>
+        <li><strong>Under 3 points:</strong> stop or redesign</li>
+      </ul>
+      <p class="small muted">Scale only if three years of margin plus avoided rework covers the North America rollout and run cost that AGCO finance prices in months 10&ndash;11. With 1,800 requests, the pilot can detect a conversion change of about 4 points (95% confidence, 80% power).</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="roadmap" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>12-month roadmap <span class="badge est">PLAN</span></h2>
+  <p class="muted">Assumes a January 2027 start: pilot from April to September 2027, decision in December 2027. Everything after month 12 is a follow-on option, not part of this request.</p>
+  <div class="roadmap" aria-hidden="true"><div class="m">M1</div><div class="m">M2</div><div class="m">M3</div><div class="m">M4</div><div class="m">M5</div><div class="m">M6</div><div class="m">M7</div><div class="m">M8</div><div class="m">M9</div><div class="m">M10</div><div class="m">M11</div><div class="m">M12</div></div>
+  <div class="roadmap">
+    <div class="bar" style="grid-column:1/4;background:var(--navy-2)">Prepare<small>Months 1&ndash;3 · Jan&ndash;Mar</small></div>
+    <div class="bar" style="grid-column:4/10;background:var(--field)">Pilot season<small>Months 4&ndash;9 · Apr&ndash;Sep</small></div>
+    <div class="bar" style="grid-column:10/12;background:var(--wheat)">Evaluate<small>M10&ndash;11</small></div>
+    <div class="bar" style="grid-column:12/13;background:var(--violet)">Decide<small>M12</small></div>
+  </div>
+  <div class="grid g4 mt2">
+    <div class="card flat"><h3>Prepare</h3><ul class="small"><li>MFA on 100% of pilot dealer accounts (phishing-resistant for admins)<sup class="cite"><a href="sources.html#src-mfa" title="Source 36">36</a></sup></li><li>Limited ERP API and network segmentation</li><li>Top 25 fault codes mapped to parts</li><li>Baseline metrics captured for 6 weeks</li><li>80% threshold validation set; vendor bake-off</li><li>Photo-retention terms signed with the AI vendor</li></ul></div>
+    <div class="card flat"><h3>Pilot</h3><ul class="small"><li>10&ndash;15 willing North American dealers plus matched control dealers</li><li>All three components live</li><li>Weekly dealer council; every override logged</li><li>Weekly review of wrong matches above 80%</li></ul></div>
+    <div class="card flat"><h3>Evaluate</h3><ul class="small"><li>Compare against baseline and control dealers</li><li>Separate incremental orders from orders that moved channel</li><li>Measured dealer time savings plus dealer feedback</li><li>Finance prices the NA rollout and run cost</li></ul></div>
+    <div class="card flat"><h3>Decide</h3><ul class="small"><li>Executive go/no-go on the five gates below</li><li>Follow-on options only after a "go": NA scale-up, AR technician support, recommend-only demand forecasting, Europe after a GDPR and Data Act review</li></ul></div>
+  </div>
+</div></section>
+
+<section id="gates"><div class="wrap">
+  <div class="grid g2">
+    <div>
+      <h2>Go/no-go gates</h2>
+      <ol>
+        <li>No high-rated risk is left without a working control.</li>
+        <li>Wrong-part orders do not rise in any part category.</li>
+        <li>MFA covers 100% of dealer accounts.</li>
+        <li>Dealers show measured time savings, backed by dealer feedback.</li>
+        <li>Incremental conversion meets the expansion test above.</li>
+      </ol>
+      <p class="small muted">Missing a gate pauses scale-up; it does not end the project.</p>
+    </div>
+    <div>
+      <h2>Pilot scorecard</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>KPI</th><th>Proposed target</th></tr></thead>
+        <tbody>
+          <tr><td>Request-to-order conversion (pilot vs control)</td><td>+5 points to recommend scale-up</td></tr>
+          <tr><td>Time from request to availability answer</td><td>Half of baseline</td></tr>
+          <tr><td>Wrong-part returns</td><td>Down, with no rise in any category</td></tr>
+          <tr><td>Wrong matches at or above 80%</td><td>Tracked weekly by category and machine age</td></tr>
+          <tr><td>Backorder date changes sent automatically</td><td>100%</td></tr>
+          <tr><td>Farmer opt-in to connected alerts</td><td>At least 50% of pilot farmers</td></tr>
+          <tr><td>Dealer override rate of AI suggestions</td><td>Falling over the season</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="change" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Change management</h2>
+  <div class="grid g3 mt2">
+    <div class="card"><h3>Dealers</h3><p>A 2&ndash;3 dealer council co-designs training and a one-page quick reference. The demo on this site doubles as the training tool. Short-term win: start with the top 25 fault codes so alerts are useful on day one.</p></div>
+    <div class="card"><h3>Farmers</h3><p>Opt-in at service visits and inside FarmerCore, in plain language: what machine data is used, who sees it, and how to turn it off. No machine data is used without consent, in line with the Ag Data Transparent principles.<sup class="cite"><a href="sources.html#src-adt" title="Source 30">30</a></sup></p></div>
+    <div class="card"><h3>Governance</h3><p>The parts and service leader owns AI accuracy and decision rights, the CISO owns security and the AI vendor review, and the CDIO owns integrations. A monthly one-page scorecard goes to dealers and AGCO leaders.</p></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/econ.js"></script>
+<script src="assets/js/business.js"></script>
+</body>
+</html>

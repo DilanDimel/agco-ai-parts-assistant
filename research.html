@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Table Two</title>
+<meta name="description" content="AGCO parts business, competitors and market research with live SEC data.">
+<meta property="og:title" content="Research · Table Two">
+<meta property="og:description" content="AGCO parts business, competitors and market research with live SEC data.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Overview</a>
+<a href="research.html" aria-current="page">Research</a>
+<a href="business-case.html">Business case</a>
+<a href="privacy.html">Privacy &amp; security</a>
+<a href="tests.html">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+  <span class="eyebrow">Research</span>
+  <h1>Client, industry and competitive research</h1>
+  <p class="lede">Everything about AGCO here comes from its SEC filings and company pages. Financials marked LIVE are pulled from SEC EDGAR's free XBRL API and refreshed every day by a scheduled GitHub Action.</p>
+  <nav class="toc" aria-label="On this page"><a href="#client">Client</a><a href="#live">Live financials</a><a href="#parts">Parts dashboard</a><a href="#agbot">AgBot and FarmerCore</a><a href="#bench">Benchmarking</a><a href="#farm">Farm economy</a><a href="#tech">Technology shortlist</a><a href="#filings">Latest filings</a></nav>
+</div></div>
+
+<section id="client"><div class="wrap">
+  <h2>AGCO at a glance</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Measure (FY2025)</th><th>Value</th><th>Why it matters here</th></tr></thead>
+      <tbody>
+        <tr><td>Headquarters, people</td><td>Duluth, Georgia; about 22,000 employees</td><td>Global manufacturer; brands Fendt, Massey Ferguson, Valtra and PTx<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></td></tr>
+        <tr><td>Net sales</td><td>$10.08B (from $14.41B in 2023)</td><td>Equipment sales are cyclical, so steady parts revenue matters more<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></td></tr>
+        <tr><td>Replacement parts</td><td>$1,873.3M, 19% of net sales</td><td>Large, recurring and tied to farmer uptime<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></td></tr>
+        <tr><td>Dealer network</td><td>About 2,800 independent dealers and distributors; 1,190 in North America</td><td>Every change has to work for independent dealers<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></td></tr>
+        <tr><td>Parts strategy</td><td>$2.3B parts target for 2029; e-commerce toward 25% of parts sales; online orders average 25% larger</td><td>Moving requests into the app supports the target<sup class="cite"><a href="sources.html#src-ar" title="Source 2">2</a></sup></td></tr>
+        <tr><td>Cyber history</td><td>May 2022 ransomware attack paused most production sites</td><td>Security has to come first in any new dealer-facing system<sup class="cite"><a href="sources.html#src-ransom" title="Source 10">10</a>,<a href="sources.html#src-10k" title="Source 1">1</a></sup></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="live" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h2>Live financials from SEC EDGAR <span class="badge live">LIVE</span></h2><span class="small muted">Refreshed <span data-sec="fetched">…</span><sup class="cite"><a href="sources.html#src-edgar" title="Source 14">14</a></sup></span></div>
+  <div class="live-strip mt1">
+    <div class="card flat kpi"><div class="label">Net sales <span data-sec="fy-year"></span></div><div class="num" data-sec="fy-sales">…</div><div class="sub" data-sec="fy-change"></div></div>
+    <div class="card flat kpi"><div class="label">Net income <span data-sec="fy-year"></span></div><div class="num" data-sec="fy-ni">…</div><div class="sub">attributable to AGCO</div></div>
+    <div class="card flat kpi"><div class="label">Gross margin <span data-sec="fy-year"></span></div><div class="num" data-sec="fy-gm">…</div><div class="sub">gross profit ÷ net sales</div></div>
+    <div class="card flat kpi"><div class="label">Latest quarter <span data-sec="q-period"></span></div><div class="num" data-sec="q-sales">…</div><div class="sub" data-sec="q-yoy"></div></div>
+  </div>
+  <div class="grid g2 mt2">
+    <div class="card flat"><h3>Net sales and net income, FY2019&ndash;FY2025</h3><div class="chart-box"><canvas id="chart-annual" aria-label="Bar chart of AGCO annual net sales with net income line"></canvas></div></div>
+    <div class="card flat"><h3>Net sales by quarter (last 8 reported)</h3><div class="chart-box"><canvas id="chart-quarterly" aria-label="Bar chart of AGCO quarterly net sales"></canvas></div><p class="small muted mt1">Q4 values are derived as full year minus Q1&ndash;Q3, because companies do not file a 10-Q for Q4.</p></div>
+  </div>
+</div></section>
+
+<section id="parts"><div class="wrap">
+  <h2>Parts performance dashboard <span class="badge src">SOURCE</span></h2>
+  <p class="muted">From the revenue disaggregation note in AGCO's FY2025 10-K. Parts revenue by segment is not tagged in the XBRL API, so these figures are quoted from the filing.<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></p>
+  <div class="grid g4 mt2">
+    <div class="card kpi"><div class="label">Parts sales 2025</div><div class="num">$1,873.3M</div><div class="sub">+3.2% vs 2023</div></div>
+    <div class="card kpi"><div class="label">Parts share of sales</div><div class="num">18.6%</div><div class="sub">from 12.6% in 2023</div></div>
+    <div class="card kpi"><div class="label">Gap to 2029 target</div><div class="num">$426.7M</div><div class="sub">$2.3B target<sup class="cite"><a href="sources.html#src-ar" title="Source 2">2</a></sup></div></div>
+    <div class="card kpi"><div class="label">Growth needed</div><div class="num">5.3%/yr</div><div class="sub">vs about 1.6%/yr 2023&ndash;25</div></div>
+  </div>
+  <div class="grid g3 mt2">
+    <div class="card flat"><h3>Total sales vs parts</h3><div class="chart-box"><canvas id="chart-parts" aria-label="Combo chart of total net sales and parts share"></canvas></div></div>
+    <div class="card flat"><h3>2025 parts sales by region</h3><div class="chart-box"><canvas id="chart-region" aria-label="Horizontal bar chart of parts sales by region"></canvas></div></div>
+    <div class="card flat"><h3>Parts share by region</h3><div class="chart-box"><canvas id="chart-share" aria-label="Bar chart of parts share of regional sales"></canvas></div></div>
+  </div>
+  <div class="grid g3 mt2">
+    <div class="card"><h3>Insight 1: Parts are the shock absorber</h3><p>Net sales fell $4.3B from 2023 to 2025 while parts grew every year. When farmers keep older machines longer, the parts journey matters most exactly when the rest of the business is weakest.</p></div>
+    <div class="card"><h3>Insight 2: North America is the right pilot</h3><p>Europe/Middle East sells the most parts in dollars ($1,227.6M), but North America has the highest parts share at 22.9% of regional sales, 1,190 dealers, and Deere as the closest connected-service benchmark.</p></div>
+    <div class="card"><h3>Insight 3: The 2029 target needs a step change</h3><p>Parts must grow more than three times faster than they have. New distribution centers help supply; AGCO also has to win demand: the right part, identified faster, ordered as genuine AGCO, ordered online.</p></div>
+  </div>
+  <p class="small muted mt1">A chart can show a relationship, not a cause. These figures show where a digital fix would matter; the pilot has to show whether ours works.</p>
+</div></section>
+
+<section id="agbot" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>What AGCO already has: AgBot, FarmerCore and Connect</h2>
+  <div class="grid g2 mt2">
+    <div>
+      <p><strong>AgBot</strong> is AGCO's AI assistant for dealers. It is built into the AGCONet portal, answers complex parts and service questions, and recognizes a dealer's own history and fleet.<sup class="cite"><a href="sources.html#src-farmercore" title="Source 5">5</a></sup> An earlier conversational assistant built with Persistent Systems was reported to answer 80% of dealers' questions and cut support tickets by 10&ndash;20% (a vendor case-study claim).<sup class="cite"><a href="sources.html#src-persistent" title="Source 12">12</a></sup> At Tech Day 2026 AGCO also showed Aurora, a voice-and-text assistant for farmers inside its Panorama platform.<sup class="cite"><a href="sources.html#src-techday" title="Source 4">4</a></sup></p>
+      <p><strong>FarmerCore</strong> gives farmers live inventory and 24/7 online parts ordering with pickup or on-farm delivery, and dealers use connected-machine data and proactive alerts to spot problems early.<sup class="cite"><a href="sources.html#src-farmercore" title="Source 5">5</a>,<a href="sources.html#src-farmercore2" title="Source 6">6</a></sup> <strong>AGCO Connect</strong> sends machine data about every 10 seconds and keeps 18 months of history.<sup class="cite"><a href="sources.html#src-cpd" title="Source 7">7</a></sup></p>
+    </div>
+    <div class="card accent">
+      <h3>What our proposal adds to AgBot</h3>
+      <ul class="check">
+        <li><strong>Farmer-side photo to inventory:</strong> AgBot answers dealer questions; our workflow starts with the farmer's photo and serial number and returns a part, a confidence score and live stock.</li>
+        <li><strong>Fault code to request:</strong> a Connect fault code becomes a drafted parts request with stock checked, waiting in the dealer queue.</li>
+        <li><strong>A decision record:</strong> every reserve, order and escalation is logged with who, when and why, which is what lets AGCO tune the 80% threshold.</li>
+        <li><strong>Build it as an AgBot skill, not a new app.</strong> Dealers already work in AGCONet, so the dealer desk belongs there.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="bench"><div class="wrap">
+  <h2>Benchmarking</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Capability</th><th>AGCO today</th><th>John Deere</th><th>CNH (New Holland, Case IH)</th></tr></thead>
+      <tbody>
+        <tr><td>Online parts ordering</td><td>FarmerCore: live inventory, 24/7 ordering, pickup or on-farm delivery<sup class="cite"><a href="sources.html#src-farmercore2" title="Source 6">6</a></sup></td><td>Online parts ordering with dealer pickup or delivery<sup class="cite"><a href="sources.html#src-deereparts" title="Source 17">17</a></sup></td><td>mycnhstore: search by part number, model, serial or keyword<sup class="cite"><a href="sources.html#src-nh" title="Source 15">15</a></sup></td></tr>
+        <tr><td>AI part identification</td><td>No public photo search found; AgBot answers dealer questions<sup class="cite"><a href="sources.html#src-farmercore" title="Source 5">5</a></sup></td><td>None found in sources reviewed</td><td>AI visual parts search; phase 1 covers 200,000 parts for current tractors<sup class="cite"><a href="sources.html#src-nh" title="Source 15">15</a></sup></td></tr>
+        <tr><td>Connected diagnostics</td><td>AGCO Connect: remote fault codes, proactive alerts<sup class="cite"><a href="sources.html#src-connect" title="Source 8">8</a>,<a href="sources.html#src-cpd" title="Source 7">7</a></sup></td><td>Connected Support and Expert Alerts notify dealers, with the customer's permission<sup class="cite"><a href="sources.html#src-deerecs" title="Source 16">16</a></sup></td><td>Not reviewed in depth</td></tr>
+        <tr><td>Fault alert to parts order</td><td>Not linked to inventory and requests</td><td>Technicians arrive with the right parts after remote analysis<sup class="cite"><a href="sources.html#src-deerecs" title="Source 16">16</a></sup></td><td>Not reviewed</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout mt2"><p><strong>How we use these benchmarks.</strong> New Holland's launch shows photo identification is commercially available in agriculture. It does not prove accuracy or fewer returns for AGCO's catalog; those are outcomes the pilot has to measure.</p></div>
+</div></section>
+
+<section id="farm" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>Farm economy context</h2>
+  <div class="grid g3 mt2">
+    <div class="card kpi"><div class="label">U.S. net farm income, 2026 forecast <span class="badge src">USDA</span></div><div class="num">$158.4B</div><div class="sub">down 2.6% from 2025 in nominal dollars; down 5.5% after inflation<sup class="cite"><a href="sources.html#src-ers" title="Source 20">20</a></sup></div></div>
+    <div class="card kpi"><div class="label">Net cash farm income, 2026 forecast <span class="badge src">USDA</span></div><div class="num">$176.4B</div><div class="sub">up 0.4% nominal, down 2.5% after inflation<sup class="cite"><a href="sources.html#src-ershl" title="Source 21">21</a></sup></div></div>
+    <div class="card"><h3>Why it matters</h3><p>Tighter farm income delays new machine purchases and keeps older machines working longer. That shifts spending toward parts and repair, and makes downtime during planting and harvest more costly for each farm.</p></div>
+  </div>
+  <p class="small muted mt1">AGCO also signed a right-to-repair memorandum with the American Farm Bureau Federation in 2023, so farmers keep access to their own diagnostics; our design keeps fault-code data visible to the farmer.<sup class="cite"><a href="sources.html#src-r2r" title="Source 22">22</a></sup></p>
+</div></section>
+
+<section id="tech"><div class="wrap">
+  <h2>Technology shortlist and how AGCO should choose</h2>
+  <p class="muted">The instructor asked us to recommend platforms, not just name the capability. We recommend a 6-week bake-off in months 1&ndash;3 between two specialist visual-search vendors and one build-on-cloud option, scored on the same labeled test set.</p>
+  <div class="table-wrap mt2">
+    <table>
+      <thead><tr><th>Option</th><th>What it is</th><th>Catalog fit</th><th>Integration effort</th><th>Data handling to confirm</th><th>Cost model</th></tr></thead>
+      <tbody>
+        <tr><td><strong>nyris</strong> <span class="badge ai">Shortlist</span></td><td>Spare-parts visual search suite; used by Bühler in myBühler<sup class="cite"><a href="sources.html#src-nyris" title="Source 18">18</a></sup></td><td>Built for spare-parts catalogs; training data sources to confirm in the bake-off</td><td>API and no-code suite; SSO with AGCONet to confirm</td><td>Photo retention, training on AGCO data, EU/US hosting</td><td>Subscription per catalog and query volume</td></tr>
+        <tr><td><strong>Partium Find</strong> <span class="badge ai">Shortlist</span></td><td>Identifies parts by photo, label text or code, even when worn or dirty<sup class="cite"><a href="sources.html#src-partium" title="Source 19">19</a></sup></td><td>Built for aftermarket parts desks and technicians</td><td>API and app; ERP connectors to confirm</td><td>Same contract terms as nyris</td><td>Subscription</td></tr>
+        <tr><td><strong>Build on a cloud AI platform</strong></td><td>Train a custom image model on AGCO's own cloud tenant</td><td>Best fit long term; needs a large labeled image set</td><td>Highest: AGCO builds and maintains the model</td><td>Strongest control: data stays in AGCO's tenant</td><td>Usage-based compute plus team cost</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid g2 mt2">
+    <div class="card"><h3>Scoring the bake-off</h3>
+      <ul class="check">
+        <li><strong>Accuracy where it counts:</strong> precision of matches at or above 80%, by part category and machine age (pre-2010, 2010&ndash;2019, 2020+)</li>
+        <li><strong>Confident-but-wrong rate</strong> above the threshold (target near zero for safety-sensitive parts, which always go to a specialist anyway)</li>
+        <li><strong>Catalog fit:</strong> how fast AGCO parts-book data and CAD images load</li>
+        <li><strong>Data terms:</strong> retention, no training on AGCO data without consent, hosting region, deletion proof</li>
+        <li><strong>Total cost</strong> for the pilot and at 1,190 dealers</li>
+      </ul>
+    </div>
+    <div class="card"><h3>Dealer-system integration</h3>
+      <p>Dealer stock lives in each dealer's management system (DMS). Some DMS vendors already send AGCO inventory and sales history every night; Flyntlok, for example, says it sends AGCO a nightly inventory file.<sup class="cite"><a href="sources.html#src-flyntlok" title="Source 13">13</a></sup></p>
+      <p>A nightly file is too old to promise a part at noon. That is why the prototype shows the age of stock data and blocks Reserve past 15 minutes. For the pilot, we recommend near-real-time stock through the limited ERP API for AGCO stock and an hourly or on-demand DMS check for pilot dealers, with "Stock unconfirmed" as the fallback.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="filings" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <div class="grid g2">
+    <div><h2>Latest AGCO filings <span class="badge live">LIVE</span></h2><p class="muted">Pulled from SEC EDGAR's submissions API. Each links to the filing on sec.gov.<sup class="cite"><a href="sources.html#src-edgar" title="Source 14">14</a></sup></p><p class="small muted">An 8-K with Item 1.05 would mean a material cybersecurity incident, which public companies generally must disclose within four business days of deciding it is material.<sup class="cite"><a href="sources.html#src-seccyber" title="Source 31">31</a></sup></p></div>
+    <ul class="feed card flat" id="filings-feed"><li class="skeleton">Loading filings…</li></ul>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/chart.umd.min.js"></script>
+<script src="assets/js/research.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGCO Connected AI Parts Assistant · Table Two</title>
+<meta name="description" content="A connected AI parts assistant for AGCO FarmerCore: photo part ID, live availability and fault-code alerts.">
+<meta property="og:title" content="AGCO Connected AI Parts Assistant · Table Two">
+<meta property="og:description" content="A connected AI parts assistant for AGCO FarmerCore: photo part ID, live availability and fault-code alerts.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html" aria-current="page">Overview</a>
+<a href="research.html">Research</a>
+<a href="business-case.html">Business case</a>
+<a href="privacy.html">Privacy &amp; security</a>
+<a href="tests.html">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <img class="bg" src="assets/img/hero-field.jpg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <span class="eyebrow">Digital transformation proposal · AGCO Corporation</span>
+    <h1>The right part, before the farmer calls.</h1>
+    <p class="lede">A Connected AI Parts Assistant inside FarmerCore. A farmer's photo or a tractor's fault code becomes a parts request with live stock attached, and the dealer approves every reservation with one click.</p>
+    <div class="btn-row mt2">
+      <a class="btn primary" href="demo.html">Try the working demo</a>
+      <a class="btn ghost" href="business-case.html">See the pilot business case</a>
+    </div>
+  </div>
+  <span class="photo-credit">AI-generated image</span>
+</section>
+
+<section class="tight" aria-labelledby="live-h">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px">
+      <h2 id="live-h" style="font-size:1.3rem;margin:0">AGCO right now</h2>
+      <span class="small muted">SEC EDGAR data refreshed <span data-sec="fetched">…</span> · latest filing <span data-sec="latest-filing">…</span></span>
+    </div>
+    <div class="live-strip mt2">
+      <div class="card kpi"><div class="label">Net sales, <span data-sec="fy-year">FY</span> <span class="badge live">LIVE</span></div><div class="num" data-sec="fy-sales">…</div><div class="sub" data-sec="fy-change">…</div></div>
+      <div class="card kpi"><div class="label">Latest quarter <span data-sec="q-period"></span> <span class="badge live">LIVE</span></div><div class="num" data-sec="q-sales">…</div><div class="sub" data-sec="q-yoy">…</div></div>
+      <div class="card kpi"><div class="label">Replacement parts, FY2025 <span class="badge src">SOURCE</span></div><div class="num">$1.87B</div><div class="sub">18.6% of net sales, up from 12.6% in 2023<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup></div></div>
+      <div class="card" data-weather="hesston"><div class="kpi"><div class="label">Field weather</div><div class="sub skeleton">Loading live weather…</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="problem-h" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">The problem</span>
+    <h2 id="problem-h">Parts are AGCO's steadiest business, but the farmer's parts journey still starts late</h2>
+    <div class="split mt2">
+      <div>
+        <p>From 2023 to 2025 AGCO's net sales fell 30% as the farm-equipment cycle turned down, yet replacement-parts sales grew every year, to $1,873.3 million.<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a></sup> AGCO wants $2.3 billion in parts sales by 2029, which needs about 5.3% growth a year versus about 1.6% a year recently.<sup class="cite"><a href="sources.html#src-ar" title="Source 2">2</a></sup></p>
+        <p>AGCO already has strong pieces. FarmerCore shows live inventory and takes parts orders 24/7, AGCO Connect lets dealers see fault codes remotely, and AgBot answers dealers' parts and service questions inside the AGCONet portal.<sup class="cite"><a href="sources.html#src-farmercore" title="Source 5">5</a>,<a href="sources.html#src-connect" title="Source 8">8</a></sup> What is missing is the link between them on the <em>reactive, dealer-assisted pathway</em>: when a farmer doesn't know the part number, or a fault appears and nobody turns it into a parts request.</p>
+        <div class="callout amber"><p><strong>We say "pathway," not "always."</strong> Many AGCO requests already start online or from a Connect alert. Our pain points describe the phone-and-counter path and are hypotheses the pilot baseline will confirm or correct.</p></div>
+      </div>
+      <div>
+        <h3>Reactive pathway today</h3>
+        <div class="flow bad" style="grid-template-columns:1fr">
+          <div class="step">Farmer notices a problem and calls or visits the dealer</div>
+          <div class="step">Dealer looks up the part by hand from the farmer's description; unclear requests loop back</div>
+          <div class="step">Dealer checks local stock, then AGCO stock in a separate system</div>
+          <div class="step">Order or backorder; arrival date is uncertain</div>
+          <div class="step">Updates depend on someone remembering to call back</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="sol-h">
+  <div class="wrap">
+    <span class="eyebrow">The solution</span>
+    <h2 id="sol-h">Three components, one journey, built on tools AGCO already owns</h2>
+    <div class="grid g3 mt2">
+      <div class="card accent"><img src="assets/img/part-hydraulic.jpg" alt="AI-generated photo of a hydraulic fitting" style="border-radius:10px;margin-bottom:12px;aspect-ratio:4/3;object-fit:cover"><h3>A. Photo part identification</h3><p>The farmer photographs the part and adds the serial number. The AI suggests the genuine part with a confidence score. New Holland already offers this kind of visual search for 200,000 parts, so the capability is commercially available.<sup class="cite"><a href="sources.html#src-nh" title="Source 15">15</a></sup></p></div>
+      <div class="card green"><img src="assets/img/part-dpf.jpg" alt="AI-generated photo of a diesel particulate filter" style="border-radius:10px;margin-bottom:12px;aspect-ratio:4/3;object-fit:cover"><h3>B. One live stock check</h3><p>Dealer and AGCO warehouse stock in one view, with the age of the data shown. Old or missing stock data never becomes a promise to the farmer: the screen shows "Stock unconfirmed."</p></div>
+      <div class="card amber"><img src="assets/img/part-cylinder.jpg" alt="AI-generated photo of a hydraulic cylinder" style="border-radius:10px;margin-bottom:12px;aspect-ratio:4/3;object-fit:cover"><h3>C. Fault-code requests</h3><p>With the farmer's opt-in, an AGCO Connect fault code drafts a parts request and checks stock before the farmer calls, the same idea as Deere's Expert Alerts.<sup class="cite"><a href="sources.html#src-deerecs" title="Source 16">16</a>,<a href="sources.html#src-connect" title="Source 8">8</a></sup></p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="rule-h" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">Human in the loop</span>
+    <h2 id="rule-h">The AI never places or reserves an order. A dealer always clicks to approve.</h2>
+    <p class="lede">This fixes the contradiction the instructor found between the to-be process map and the prototype. Here is exactly who does what.</p>
+    <div class="table-wrap mt2">
+      <table>
+        <thead><tr><th>Who acts</th><th>What happens</th><th>When</th></tr></thead>
+        <tbody>
+          <tr><td><span class="badge ai">Automatic</span></td><td>Stock lookup, drafting a request from a fault code, routing it to the right queue, order-status answers, backorder ETA notices to the farmer</td><td>Always, logged and reviewed weekly. No money is committed.</td></tr>
+          <tr><td><span class="badge ok">Dealer approves</span></td><td><strong>Reserve</strong> from dealer stock, or <strong>Order from AGCO</strong> when the dealer is short</td><td>Only when <strong>all</strong> are true: AI confidence is 80% or more, the serial number matches, the part is not safety-sensitive, and stock data is fresh (15 minutes or newer)</td></tr>
+          <tr><td><span class="badge warn">Parts specialist</span></td><td>Reviews the photo, serial and stock, then decides</td><td>Below 80%, serial conflict, safety-sensitive part (brakes, steering, hitch, hydraulics under load), no stock anywhere, or the dealer chooses to escalate</td></tr>
+          <tr><td><span class="badge bad">Stock unconfirmed</span></td><td>Reserve is blocked; the request goes to the dealer callback queue</td><td>Stock data older than 15 minutes or the inventory system is down</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted mt1">80% is a provisional threshold. It is validated in months 1&ndash;3 on labeled photos across machine ages and part categories, and wrong matches above 80% are tracked weekly during the pilot. <a href="tests.html">See the 13 rule tests running live.</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="pilot-h">
+  <div class="wrap">
+    <div class="grid g2">
+      <div>
+        <span class="eyebrow">The ask</span>
+        <h2 id="pilot-h">A one-season pilot with 10&ndash;15 North American dealers</h2>
+        <p>North America has AGCO's highest parts share (22.9% of regional sales) and 1,190 dealers, and Deere's Connected Support is the local benchmark.<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a>,<a href="sources.html#src-deerecs" title="Source 16">16</a></sup> The pilot costs <strong>$1.7&ndash;3.2M</strong> in the pilot year (team planning estimate; the line items now add up). It is bought for evidence, not payback: the base case measures about $19K of value across 12 dealers, and the decision to scale rests on incremental order conversion.</p>
+        <div class="btn-row"><a class="btn primary" href="business-case.html">Open the pilot calculator</a><a class="btn ghost" href="business-case.html#roadmap">12-month roadmap</a></div>
+      </div>
+      <div class="card">
+        <h3>12 months, start to decision</h3>
+        <ul class="check">
+          <li><strong>Months 1&ndash;3, Prepare:</strong> MFA, limited ERP API, top 25 fault codes, baseline, 80% validation set, vendor photo terms</li>
+          <li><strong>Months 4&ndash;9, Pilot:</strong> one planting and harvest season, weekly dealer council</li>
+          <li><strong>Months 10&ndash;11, Evaluate:</strong> compare with the baseline and matched control dealers</li>
+          <li><strong>Month 12, Decide:</strong> executive go/no-go on North America scale-up</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="fixed-h" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">Since the Sprint 10 draft</span>
+    <h2 id="fixed-h">What we changed after instructor feedback</h2>
+    <div class="grid g2 mt2">
+      <ul class="check">
+        <li>Approval rule reconciled: the dealer approves every reservation and order; automatic steps are listed</li>
+        <li>New tests at exactly 80% and 79%, plus high-confidence cases that still go to a specialist</li>
+        <li>Stale or unavailable inventory now shows "Stock unconfirmed" and blocks Reserve</li>
+        <li>AgBot added to the client context, with what our workflows add</li>
+        <li>Image-recognition vendor shortlist with evaluation criteria</li>
+      </ul>
+      <ul class="check">
+        <li>Roadmap brought inside 12 months; later phases are follow-on only</li>
+        <li>Pilot economics rebuilt: eligible requests, incremental conversion, contribution margin, avoidable rework</li>
+        <li>Costs reconciled to $1.7&ndash;3.2M; the old $18.7M "1% lift" figure is retired</li>
+        <li>Photo and serial-number retention terms for the AI vendor; 80% treated as provisional</li>
+        <li>Live AGCO data from SEC EDGAR and a privacy page built from primary sources</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

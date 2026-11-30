@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and security · Table Two</title>
+<meta name="description" content="Data, privacy and cybersecurity research behind the assistant.">
+<meta property="og:title" content="Privacy and security · Table Two">
+<meta property="og:description" content="Data, privacy and cybersecurity research behind the assistant.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Overview</a>
+<a href="research.html">Research</a>
+<a href="business-case.html">Business case</a>
+<a href="privacy.html" aria-current="page">Privacy &amp; security</a>
+<a href="tests.html">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+  <span class="eyebrow">Privacy, security and AI governance</span>
+  <h1>Farmer data stays the farmer's, and the AI sees as little as possible</h1>
+  <p class="lede">This page is built from primary sources: the EU and U.S. rules that apply, AGCO's own published data practices, and the NIST and CISA frameworks AGCO already uses. Proposals are marked as ours.</p>
+  <nav class="toc" aria-label="On this page"><a href="#map">Data map</a><a href="#photos">Photo retention</a><a href="#vendor">Vendor terms</a><a href="#laws">Rules that apply</a><a href="#security">Security controls</a><a href="#ai">AI governance</a><a href="#incident">Incident plan</a><a href="#this-site">This website</a></nav>
+</div></div>
+
+<section id="map"><div class="wrap">
+  <h2>Data map: what the assistant touches and who sees it <span class="badge est">PROPOSAL</span></h2>
+  <div class="table-wrap mt2"><table>
+    <thead><tr><th>Data</th><th>Why it is needed</th><th>Who sees it</th><th>Sent to AI vendor?</th><th>Proposed retention</th></tr></thead>
+    <tbody>
+      <tr><td>Part photo</td><td>Identify the part</td><td>Farmer, their dealer</td><td><span class="badge warn">Yes</span> location data (EXIF/GPS) stripped on the phone first</td><td>30 days, then deleted; kept longer only if attached to a warranty claim</td></tr>
+      <tr><td>Machine model and serial number</td><td>Check fitment</td><td>Farmer, their dealer, AGCO parts</td><td><span class="badge warn">Yes</span> with no name or contact details attached</td><td>Vendor: deleted within 30 days. AGCO: with the order record</td></tr>
+      <tr><td>Fault codes (AGCO Connect)</td><td>Draft a request before the farmer calls</td><td>Farmer, their dealer</td><td><span class="badge ok">No</span></td><td>Connect keeps 18 months, then deletes automatically<sup class="cite"><a href="sources.html#src-cpd" title="Source 7">7</a></sup></td></tr>
+      <tr><td>Name, phone, email, farm address</td><td>Notifications and delivery</td><td>Farmer's own dealer only</td><td><span class="badge ok">No</span></td><td>AGCO and dealer CRM policy</td></tr>
+      <tr><td>Orders, prices, payment</td><td>Fulfil the order</td><td>Farmer, dealer, AGCO finance</td><td><span class="badge ok">No</span></td><td>Accounting and tax rules</td></tr>
+      <tr><td>Decision log (who approved what, when)</td><td>Accountability, threshold tuning</td><td>Dealer, AGCO parts leadership</td><td><span class="badge ok">No</span></td><td>Length of pilot plus 2 years</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout green mt2"><p><strong>Minimization by design.</strong> The AI gets only the part photo, model and serial number. It never gets names, contact details or payment data, and each dealer sees only its own customers. This follows GDPR's data-minimization and storage-limitation principles (Article 5)<sup class="cite"><a href="sources.html#src-gdpr" title="Source 23">23</a></sup> and the farm-data principle that collection stays inside what the farmer agreed to.<sup class="cite"><a href="sources.html#src-adt" title="Source 30">30</a></sup></p></div>
+</div></section>
+
+<section id="photos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="grid g2">
+    <div>
+      <h2>Photo and serial-number retention</h2>
+      <p>The instructor asked how long the image-recognition provider can keep photos and serial numbers, and what the contract allows. Our proposed terms:</p>
+      <ul class="check">
+        <li><strong>Purpose-limited processing:</strong> the vendor processes photos only to return a part match for AGCO.</li>
+        <li><strong>Deleted within 30 days</strong>, including backups and logs, with a written deletion certificate on request.</li>
+        <li><strong>No training on AGCO data</strong> for any other customer's model without AGCO's written consent. Training AGCO's own model requires farmer notice and opt-in.</li>
+        <li><strong>Region:</strong> U.S. hosting for the North America pilot; EU hosting before any European rollout.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Why the contract matters</h3>
+      <p>The U.S. Federal Trade Commission has warned that AI model providers who quietly use customer data to train models, or change their terms without clear notice and consent, may break the law, and that the FTC has ordered companies to delete models built on improperly obtained data.<sup class="cite"><a href="sources.html#src-ftc" title="Source 29">29</a></sup></p>
+      <p>AGCO already publishes how long its connected products keep data: AGCO Connect keeps 18 months of machine data, and sharing with outside data vendors is off by default and can be turned off at any time.<sup class="cite"><a href="sources.html#src-cpd" title="Source 7">7</a></sup> The parts assistant should meet the same standard and be listed in that sheet.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="vendor"><div class="wrap">
+  <h2>AI vendor contract checklist <span class="badge est">PROPOSAL</span></h2>
+  <div class="grid g3 mt2">
+    <div class="card flat"><h3>Data terms</h3><ul class="small"><li>Data processing agreement (GDPR Article 28 processor terms)<sup class="cite"><a href="sources.html#src-gdpr" title="Source 23">23</a></sup></li><li>List of subprocessors, with notice before changes</li><li>30-day deletion and deletion certificate</li><li>No training without written consent</li></ul></div>
+    <div class="card flat"><h3>Security terms</h3><ul class="small"><li>Independent audit report (for example SOC 2 Type II or ISO 27001)</li><li>Encryption in transit and at rest</li><li>SSO with AGCONet; phishing-resistant MFA for admins<sup class="cite"><a href="sources.html#src-mfa" title="Source 36">36</a></sup></li><li>Breach notice to AGCO within 24 hours</li></ul></div>
+    <div class="card flat"><h3>Service terms</h3><ul class="small"><li>Uptime commitment covering planting and harvest</li><li>Backup ordering by phone and email if the service is down</li><li>Accuracy reporting by part category each month</li><li>Exit plan: export of AGCO's labeled data</li></ul></div>
+  </div>
+</div></section>
+
+<section id="laws" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>Rules that apply</h2>
+  <div class="table-wrap mt2"><table>
+    <thead><tr><th>Rule</th><th>What it requires, in short</th><th>What the design does</th></tr></thead>
+    <tbody>
+      <tr><td><strong>EU GDPR</strong><sup class="cite"><a href="sources.html#src-gdpr" title="Source 23">23</a>,<a href="sources.html#src-ecind" title="Source 24">24</a></sup></td><td>Lawful basis, minimization, storage limits, people's rights to access and erase; limits on decisions made only by automated means (Article 22)</td><td>Collect only what is needed, retention limits, and a person approves every order, so no decision is fully automated. Europe waits for a country-by-country review.</td></tr>
+      <tr><td><strong>EU Data Act</strong><sup class="cite"><a href="sources.html#src-dataact" title="Source 25">25</a></sup></td><td>Since September 12, 2025, users of connected products, including farm machinery, can access the data their machines generate and share it with others</td><td>Fault-code data stays visible to the farmer; the assistant uses it only with opt-in.</td></tr>
+      <tr><td><strong>EU AI Act</strong><sup class="cite"><a href="sources.html#src-aiact" title="Source 26">26</a></sup></td><td>Risk-based rules; transparency when people interact with AI</td><td>Part identification is unlikely to be high-risk, but every AI suggestion is labeled with its confidence and the farmer can always ask for a person.</td></tr>
+      <tr><td><strong>California CCPA/CPRA</strong><sup class="cite"><a href="sources.html#src-ccpa" title="Source 27">27</a></sup></td><td>Rights to know, delete, correct and opt out of sale or sharing</td><td>No sale or sharing of farmer data; requests handled through AGCO's privacy process.</td></tr>
+      <tr><td><strong>Texas Data Privacy and Security Act</strong><sup class="cite"><a href="sources.html#src-tdpsa" title="Source 28">28</a></sup></td><td>Effective July 1, 2024; consumer rights over personal data and data-protection assessments</td><td>Same rights process; a data-protection assessment before launch.</td></tr>
+      <tr><td><strong>SEC cybersecurity disclosure</strong><sup class="cite"><a href="sources.html#src-seccyber" title="Source 31">31</a></sup></td><td>Public companies disclose material cyber incidents on Form 8-K Item 1.05, generally within four business days of deciding they are material, and describe cyber risk management yearly</td><td>The incident plan includes the materiality and SEC steps.</td></tr>
+      <tr><td><strong>FTC on AI data use</strong><sup class="cite"><a href="sources.html#src-ftc" title="Source 29">29</a></sup></td><td>Keep privacy promises; no secret training on customer data</td><td>Contract bans training without consent.</td></tr>
+      <tr><td><strong>Ag Data Transparent principles</strong><sup class="cite"><a href="sources.html#src-adt" title="Source 30">30</a></sup></td><td>Farmer consent, transparency, portability, the right to stop collection and delete data</td><td>Opt-in for machine data, plain-language notice, delete on request.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted mt1">This is a student summary, not legal advice. AGCO legal would confirm which rules apply in each country.</p>
+</div></section>
+
+<section id="security"><div class="wrap">
+  <h2>Security controls mapped to NIST CSF 2.0</h2>
+  <p class="muted">AGCO's cybersecurity program is led by its Chief Information Security Officer, reports to the Audit Committee, and is modeled on the NIST Cybersecurity Framework.<sup class="cite"><a href="sources.html#src-10k" title="Source 1">1</a>,<a href="sources.html#src-csf" title="Source 32">32</a></sup> After the May 2022 ransomware attack paused most production sites<sup class="cite"><a href="sources.html#src-ransom" title="Source 10">10</a></sup>, new dealer access has to be secure from day one.</p>
+  <div class="table-wrap mt2"><table>
+    <thead><tr><th>CSF 2.0 function</th><th>Controls for the parts assistant</th></tr></thead>
+    <tbody>
+      <tr><td>Govern</td><td>Named owners (CISO, CDIO, parts and service leader); Audit Committee reporting; dealer security terms; AI vendor contract</td></tr>
+      <tr><td>Identify</td><td>Data map above; threat list: stolen dealer logins, ransomware through the hybrid link, cloud misconfiguration, wrong-part suggestions</td></tr>
+      <tr><td>Protect</td><td>Phishing-resistant MFA (FIDO/WebAuthn) for admins and MFA for every dealer account<sup class="cite"><a href="sources.html#src-mfa" title="Source 36">36</a></sup>; least-privilege roles; segmentation and a limited, encrypted ERP API<sup class="cite"><a href="sources.html#src-cisacloud" title="Source 38">38</a></sup>; phishing training<sup class="cite"><a href="sources.html#src-cisasb" title="Source 37">37</a></sup></td></tr>
+      <tr><td>Detect</td><td>Central logging and alerts for unusual logins, bulk downloads and rule changes</td></tr>
+      <tr><td>Respond</td><td>Six-step incident plan below, using AGCO's existing process</td></tr>
+      <tr><td>Recover</td><td>Tested offline backups; phone and email backup ordering so dealers keep selling</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="ai" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>AI governance: treating 80% as provisional</h2>
+  <div class="grid g2 mt2">
+    <div>
+      <p>We use the four functions of NIST's AI Risk Management Framework: Govern, Map, Measure and Manage.<sup class="cite"><a href="sources.html#src-airmf" title="Source 34">34</a>,<a href="sources.html#src-genai" title="Source 35">35</a></sup></p>
+      <ul class="check">
+        <li><strong>Govern:</strong> the parts and service leader owns the threshold and decision rights; changes need sign-off and are logged.</li>
+        <li><strong>Map:</strong> the harm we care about most is a confident wrong match on a safety-sensitive part, so those always go to a specialist.</li>
+        <li><strong>Measure:</strong> before the pilot, test the model on a labeled photo set balanced across part categories and machine ages; during the pilot, track wrong matches at or above 80% every week.</li>
+        <li><strong>Manage:</strong> if precision above the threshold drops in any category, raise that category's threshold or send it to specialists until fixed.</li>
+      </ul>
+    </div>
+    <div class="card amber">
+      <h3>How the threshold gets set</h3>
+      <p>80% is our starting point, not a validated number. In months 1&ndash;3 the team scores the shortlisted model on labeled photos and picks, for each part category, the lowest threshold where confident matches are almost never wrong. The prototype's <a href="tests.html">boundary tests</a> check that the rule is applied exactly: 80% passes, 79% does not.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="incident"><div class="wrap">
+  <h2>If something goes wrong</h2>
+  <div class="flow mt2" style="grid-template-columns:repeat(6,minmax(0,1fr))">
+    <div class="step"><strong>Contain:</strong> disable affected accounts; cut the app's link to the ERP if needed</div>
+    <div class="step"><strong>Activate</strong> AGCO's incident response plan</div>
+    <div class="step"><strong>Keep selling:</strong> dealers switch to phone and email ordering</div>
+    <div class="step"><strong>Restore</strong> from clean, tested backups</div>
+    <div class="step"><strong>Notify:</strong> affected people, regulators, and the SEC materiality decision<sup class="cite"><a href="sources.html#src-seccyber" title="Source 31">31</a></sup></div>
+    <div class="step"><strong>Learn:</strong> review with the Audit Committee</div>
+  </div>
+</div></section>
+
+<section id="this-site" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>How this website handles your data</h2>
+  <div class="grid g2 mt2">
+    <ul class="check">
+      <li><strong>No cookies, no analytics, no tracking pixels, no accounts.</strong></li>
+      <li><strong>Photos you try in the demo never leave your device.</strong> The browser reads the file locally to show it; nothing is uploaded, and the "AI" score is simulated.</li>
+      <li><strong>Demo progress is saved only in your browser</strong> (localStorage) so the farmer and dealer views stay in sync. The Reset button on the demo page clears it.</li>
+    </ul>
+    <div>
+      <p><strong>Outside services this site calls</strong></p>
+      <ul class="small">
+        <li><strong>Open-Meteo</strong>, for live weather at fixed public coordinates (Hesston, Kansas). Your location is never requested.<sup class="cite"><a href="sources.html#src-openmeteo" title="Source 39">39</a></sup></li>
+        <li><strong>Google Fonts</strong>, for the Inter and Archivo typefaces.</li>
+        <li><strong>SEC EDGAR</strong> data is fetched by a GitHub Action on GitHub's servers, not by your browser.<sup class="cite"><a href="sources.html#src-edgar" title="Source 14">14</a></sup></li>
+        <li>The site is hosted on GitHub Pages and Vercel, which keep standard server logs under their own privacy policies.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+
+</body>
+</html>

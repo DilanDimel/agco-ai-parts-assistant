@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working demo · Table Two</title>
+<meta name="description" content="Farmer app and dealer desk, connected.">
+<meta property="og:title" content="Working demo · Table Two">
+<meta property="og:description" content="Farmer app and dealer desk, connected.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Overview</a>
+<a href="research.html">Research</a>
+<a href="business-case.html">Business case</a>
+<a href="privacy.html">Privacy &amp; security</a>
+<a href="tests.html">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" aria-current="page" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<link rel="stylesheet" href="assets/css/demo.css">
+<div class="page-head" style="padding-bottom:18px"><div class="wrap">
+  <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end">
+    <div>
+      <span class="eyebrow">Working prototype <span class="badge sim">SIMULATED DATA</span></span>
+      <h1 style="font-size:clamp(1.7rem,3.4vw,2.5rem)">Farmer app and dealer desk, connected</h1>
+      <p class="muted" style="margin:0;max-width:70ch">Everything here works: create requests from a tractor fault or a photo, then approve, order or escalate them at the dealer desk. Decisions update the farmer's phone. Progress is saved in this browser only; open the page in two tabs to watch them sync.</p>
+    </div>
+    <button class="btn ghost sm" id="reset-demo">Reset demo</button>
+  </div>
+  <ol class="guide" id="guide" aria-label="Guided demo">
+    <li><button data-step="1"><b>1</b> Tractor reports a fault</button></li>
+    <li><button data-step="2"><b>2</b> Farmer scans a part</button></li>
+    <li><button data-step="3"><b>3</b> Dealer approves a ready request</button></li>
+    <li><button data-step="4"><b>4</b> Try a hard case</button></li>
+    <li><button data-step="5"><b>5</b> Warehouse moves an ETA</button></li>
+  </ol>
+  <p class="small muted" id="guide-hint" aria-live="polite" style="margin:8px 0 0">Pick a step, or explore freely.</p>
+</div></div>
+
+<section class="tight"><div class="wrap demo-grid">
+  <!-- Farmer phone -->
+  <div class="phone-col">
+    <div class="col-label">Farmer · Hart Farms <span class="badge sim">SIM</span></div>
+    <div class="phone" id="phone">
+      <div class="phone-top"><span id="ph-time">9:41</span><span>FarmerCore</span><span>5G ▮▮▮</span></div>
+      <div class="phone-body" id="ph-body"></div>
+      <nav class="phone-tabs" aria-label="Farmer app">
+        <button data-tab="home" aria-pressed="true">Home</button>
+        <button data-tab="scan">Scan part</button>
+        <button data-tab="orders">Orders <span class="dot" id="orders-dot" hidden></span></button>
+        <button data-tab="alerts">Alerts <span class="dot" id="alerts-dot" hidden></span></button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Dealer desk -->
+  <div class="desk-col">
+    <div class="col-label">Dealer desk · Hart Machinery Co. <span class="badge sim">SIM</span></div>
+    <div class="desk card flat" style="padding:0">
+      <div class="kpis" id="kpis"></div>
+      <div class="filters" role="group" aria-label="Filter requests">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="ready">Ready</button>
+        <button data-filter="review">Needs review</button>
+        <button data-filter="done">Done</button>
+      </div>
+      <div class="desk-split">
+        <ul class="queue" id="queue" aria-label="Request queue"></ul>
+        <div class="detail" id="detail" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="tight" style="padding-top:0"><div class="wrap grid g2">
+  <div class="card flat"><h3>What each system did <span class="small muted">(behind the scenes)</span></h3><ul class="feed2" id="feed"></ul></div>
+  <div class="card flat"><h3>Decision audit log</h3><div class="table-wrap" style="box-shadow:none"><table class="small"><thead><tr><th>Time</th><th>Request</th><th>Decision</th><th>By</th></tr></thead><tbody id="audit"></tbody></table></div></div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/rules.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype tests · Table Two</title>
+<meta name="description" content="Decision rule test cases run live in your browser.">
+<meta property="og:title" content="Prototype tests · Table Two">
+<meta property="og:description" content="Decision rule test cases run live in your browser.">
+<meta property="og:image" content="assets/img/hero-field.jpg">
+<meta name="theme-color" content="#0b1240">
+<link rel="icon" href="assets/img/t2-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><strong>Student project.</strong> Not affiliated with or endorsed by AGCO Corporation. Demo data is simulated unless marked <span class="badge live" style="font-size:.66rem">LIVE</span> or <span class="badge src" style="font-size:.66rem">SOURCE</span>. Photos are AI-generated.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/t2-mark.png" alt="" width="34" height="31"><span>Table Two Consulting<small>AGCO Connected AI Parts Assistant</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Overview</a>
+<a href="research.html">Research</a>
+<a href="business-case.html">Business case</a>
+<a href="privacy.html">Privacy &amp; security</a>
+<a href="tests.html" aria-current="page">Tests</a>
+<a href="about.html">About</a>
+<a href="sources.html">Sources</a>
+<a href="demo.html" class="cta">Try the demo</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="page-head"><div class="wrap">
+  <span class="eyebrow">Prototype testing</span>
+  <h1>The rules, tested live in your browser</h1>
+  <p class="lede">These 13 cases run against the exact rules code the dealer desk uses, every time this page loads. Expected results were written before the code. The same cases run in Node on every change to the repository.</p>
+  <div class="btn-row mt2"><button class="btn primary" id="rerun">Run the tests again</button><a class="btn ghost" href="demo.html">Try them by hand in the demo</a></div>
+</div></div>
+<section class="tight"><div class="wrap">
+  <div class="grid g3" id="test-summary"></div>
+  <div class="table-wrap mt2"><table id="test-table">
+    <thead><tr><th>ID</th><th>Case</th><th>Expected</th><th>Actual</th><th>Result</th></tr></thead>
+    <tbody><tr><td colspan="5" class="muted">Running…</td></tr></tbody>
+  </table></div>
+  <p class="small muted mt1">Policy under test: confidence minimum <span id="pol-conf"></span>% (provisional), stock data limit <span id="pol-stale"></span> minutes, quantity <span id="pol-qty"></span> per request.</p>
+</div></section>
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <div class="grid g2">
+    <div>
+      <h2>Demo requests that match the tests</h2>
+      <p>Each instructor-requested case has a seeded request in the <a href="demo.html">dealer desk</a>, so you can click through it yourself.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Request</th><th>Case</th><th>Test</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">R-1042</td><td>88%, in stock: Ready, dealer reserves</td><td>T1</td></tr>
+          <tr><td class="mono">R-1045</td><td>Exactly 80%, in stock, serial matched: Ready</td><td>T2</td></tr>
+          <tr><td class="mono">R-1047</td><td>79%: blocked, specialist</td><td>T3</td></tr>
+          <tr><td class="mono">R-1043</td><td>92% brake part, safety-sensitive: specialist</td><td>T4</td></tr>
+          <tr><td class="mono">R-1044</td><td>90% with serial conflict: specialist</td><td>T5</td></tr>
+          <tr><td class="mono">R-1039</td><td>41% unlabeled cylinder: specialist</td><td>T6</td></tr>
+          <tr><td class="mono">R-1046</td><td>Stock data 47 minutes old: "Stock unconfirmed"</td><td>T7</td></tr>
+          <tr><td class="mono">R-1040</td><td>0 at dealer, 140 at AGCO: Order from AGCO</td><td>T9</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h2>Defect found and fixed</h2>
+      <p>In the first Sprint 10 build, a request with no stock anywhere could not be escalated, because quantity validation and the stock check were one rule. We split them, so Escalate is always available on an open request, and kept the case as regression test T12.</p>
+      <h3 class="mt2">Manual checks (team walkthrough)</h3>
+      <ul class="check">
+        <li>Filters change the request list only; the counters stay the same</li>
+        <li>A farmer request created in the phone appears in the dealer queue, and the dealer's decision updates the farmer's order tracking</li>
+        <li>An ETA change from the AGCO warehouse notifies the farmer with no dealer action</li>
+        <li>Layout works at phone (390 px) and laptop (1440 px) widths</li>
+      </ul>
+      <p class="small muted">Usability target: a new user can reserve an eligible request and spot a blocked one within 30 seconds. That measures the screen, not sales; business results are what the pilot measures.</p>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/img/table-two-logo.jpg" alt="Table Two Consulting logo" width="140" style="background:#fff;border-radius:10px;padding:8px;margin-bottom:12px">
+        <p>Team Tantalizing Table Two: Dilan Desman, Wesley Taylor and Samson Romano. INSC 20263 Business Information Systems, Texas Christian University, Fall 2026.</p>
+        <p class="small">This is a class project. It is not affiliated with, sponsored by or endorsed by AGCO Corporation, Deere &amp; Company or CNH Industrial. Brand names belong to their owners and are used only to describe them. All prototype records are simulated.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul><li><a href="index.html">Overview</a></li><li><a href="research.html">Research</a></li><li><a href="business-case.html">Business case</a></li><li><a href="privacy.html">Privacy &amp; security</a></li><li><a href="tests.html">Tests</a></li><li><a href="about.html">About</a></li><li><a href="sources.html">Sources</a></li><li><a href="demo.html">Try the demo</a></li></ul>
+      </div>
+      <div>
+        <h4>Data on this site</h4>
+        <ul>
+          <li><span class="badge live">LIVE</span> AGCO filings from SEC EDGAR, refreshed daily</li>
+          <li class="mt1"><span class="badge live">LIVE</span> Field weather from Open-Meteo</li>
+          <li class="mt1"><span class="badge src">SOURCE</span> Figures quoted from cited filings</li>
+          <li class="mt1"><span class="badge est">TEAM ESTIMATE</span> Our planning assumptions</li>
+          <li class="mt1"><span class="badge sim">SIMULATED</span> Demo farmers, dealers, parts</li>
+        </ul>
+        <p class="small mt2">No cookies, no tracking. <a href="privacy.html#this-site">How this site handles data</a>.</p>
+      </div>
+    </div>
+    <p class="small mt2" style="opacity:.7">© <span data-year>2026</span> Tantalizing Table Two · Source code on GitHub</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/rules.js"></script>
+<script src="assets/js/cases.js"></script>
+<script src="assets/js/tests-page.js"></script>
+</body>
+</html>
